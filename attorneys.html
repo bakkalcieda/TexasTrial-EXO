@@ -1,0 +1,720 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Attorneys | Hicks Thomas LLP</title>
+    <link rel="stylesheet" href="css/attorneys.css" />
+</head>
+<body>
+    
+    <!-- CHECKBOX CACHÉE -->
+    <input type="checkbox" id="drawerToggle" class="drawer__checkbox" />
+    
+    <!-- HEADER -->
+    <header class="header">
+        <div class="header__inner">
+            
+            <a href="index.html" class="header__logo">
+                <img src="images/LOGO.png" alt="Hicks Thomas LLP" />
+            </a>
+            
+            <label for="drawerToggle" class="header__burger" aria-label="Ouvrir le menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </label>
+            
+            <nav class="header__nav">
+                <ul class="nav__list">
+                    <li class="nav__item">
+                        <a href="index.html" class="nav__link">Home</a>
+                    </li>
+                    <li class="nav__item nav__item--active">
+                        <a href="attorneys.html" class="nav__link">Attorneys</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="#" class="nav__link">Practice Areas ▾</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="#" class="nav__link">News</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="contact.html" class="nav__link">Contact</a>
+                    </li>
+                </ul>
+            </nav>
+            
+        </div>
+    </header>
+    
+    <!-- DRAWER MOBILE -->
+    <div class="mobile-drawer">
+        <label for="drawerToggle" class="mobile-drawer__close">&#x2715;</label>
+        <nav>
+            <ul class="mobile-drawer__list">
+                <li><a href="index.html" class="mobile-drawer__link">Home</a></li>
+                <li><a href="attorneys.html" class="mobile-drawer__link mobile-drawer__link--active">Attorneys</a></li>
+                <li><a href="#" class="mobile-drawer__link">Practice Areas</a></li>
+                <li><a href="#" class="mobile-drawer__link">News</a></li>
+                <li><a href="contact.html" class="mobile-drawer__link">Contact</a></li>
+            </ul>
+        </nav>
+    </div>
+    
+    <!-- OVERLAY -->
+    <label for="drawerToggle" class="mobile-overlay"></label>
+    
+    <!-- FILTRES -->
+    <section class="filter-section">
+        <div class="filter-buttons">
+            <button class="filter-btn active">All Attorneys</button>
+            <button class="filter-btn">Of Counsel</button>
+            <button class="filter-btn">Partner</button>
+            <button class="filter-btn">Associate</button>
+        </div>
+    </section>
+    
+    <!-- GRILLE DES AVOCATS -->
+    <section class="attorneys-section">
+        <div class="attorneys-grid">
+            
+            <!-- CARTE 1 -->
+            <div class="atty-card">
+                <div class="atty-card__img">
+                    <a href="attorney-detail.html">
+                        <img src="images/Stephen_Loftin_183R.jpg" alt="Prénom Nom" />
+                    </a>
+                </div>
+                <div class="atty-card__body">
+                    <h3 class="atty-card__name">Prénom Nom</h3>
+                    <p class="atty-card__role">Partner</p>
+                    <a href="tel:7135479100" class="atty-card__phone">713-547-9100</a>
+                    <a href="mailto:email@hicksthomas.com" class="atty-card__email">Email</a>
+                </div>
+            </div>
+            
+            <!-- CARTE 2 -->
+            <div class="atty-card">
+                <div class="atty-card__img">
+                    <a href="attorney-detail.html">
+                        <img src="images/Stephen_Loftin_183R.jpg" alt="Prénom Nom" />
+                    </a>
+                </div>
+                <div class="atty-card__body">
+                    <h3 class="atty-card__name">Prénom Nom</h3>
+                    <p class="atty-card__role">Partner</p>
+                    <a href="tel:7135479100" class="atty-card__phone">713-547-9100</a>
+                    <a href="mailto:email@hicksthomas.com" class="atty-card__email">Email</a>
+                </div>
+            </div>
+            
+            <!-- CARTE 3 -->
+            <div class="atty-card">
+                <div class="atty-card__img">
+                    <a href="attorney-detail.html">
+                        <img src="images/Stephen_Loftin_183R.jpg" alt="Prénom Nom" />
+                    </a>
+                </div>
+                <div class="atty-card__body">
+                    <h3 class="atty-card__name">Prénom Nom</h3>
+                    <p class="atty-card__role">Partner</p>
+                    <a href="tel:7135479100" class="atty-card__phone">713-547-9100</a>
+                    <a href="mailto:email@hicksthomas.com" class="atty-card__email">Email</a>
+                </div>
+            </div>
+            
+            <!-- CARTE 4 -->
+            <div class="atty-card">
+                <div class="atty-card__img">
+                    <a href="attorney-detail.html">
+                        <img src="images/Stephen_Loftin_183R.jpg" alt="Prénom Nom" />
+                    </a>
+                </div>
+                <div class="atty-card__body">
+                    <h3 class="atty-card__name">Prénom Nom</h3>
+                    <p class="atty-card__role">Partner</p>
+                    <a href="tel:7135479100" class="atty-card__phone">713-547-9100</a>
+                    <a href="mailto:email@hicksthomas.com" class="atty-card__email">Email</a>
+                </div>
+            </div>
+            
+            <!-- CARTE 5 -->
+            <div class="atty-card">
+                <div class="atty-card__img">
+                    <a href="attorney-detail.html">
+                        <img src="images/Stephen_Loftin_183R.jpg" alt="Prénom Nom" />
+                    </a>
+                </div>
+                <div class="atty-card__body">
+                    <h3 class="atty-card__name">Prénom Nom</h3>
+                    <p class="atty-card__role">Partner</p>
+                    <a href="tel:7135479100" class="atty-card__phone">713-547-9100</a>
+                    <a href="mailto:email@hicksthomas.com" class="atty-card__email">Email</a>
+                </div>
+            </div>
+            
+            <!-- CARTE 6 -->
+            <div class="atty-card">
+                <div class="atty-card__img">
+                    <a href="attorney-detail.html">
+                        <img src="images/Stephen_Loftin_183R.jpg" alt="Prénom Nom" />
+                    </a>
+                </div>
+                <div class="atty-card__body">
+                    <h3 class="atty-card__name">Prénom Nom</h3>
+                    <p class="atty-card__role">Partner</p>
+                    <a href="tel:7135479100" class="atty-card__phone">713-547-9100</a>
+                    <a href="mailto:email@hicksthomas.com" class="atty-card__email">Email</a>
+                </div>
+            </div>
+            
+            <!-- CARTE 7 -->
+            <div class="atty-card">
+                <div class="atty-card__img">
+                    <a href="attorney-detail.html">
+                        <img src="images/Stephen_Loftin_183R.jpg" alt="Prénom Nom" />
+                    </a>
+                </div>
+                <div class="atty-card__body">
+                    <h3 class="atty-card__name">Prénom Nom</h3>
+                    <p class="atty-card__role">Partner</p>
+                    <a href="tel:7135479100" class="atty-card__phone">713-547-9100</a>
+                    <a href="mailto:email@hicksthomas.com" class="atty-card__email">Email</a>
+                </div>
+            </div>
+            
+            <!-- CARTE 8 -->
+            <div class="atty-card">
+                <div class="atty-card__img">
+                    <a href="attorney-detail.html">
+                        <img src="images/Stephen_Loftin_183R.jpg" alt="Prénom Nom" />
+                    </a>
+                </div>
+                <div class="atty-card__body">
+                    <h3 class="atty-card__name">Prénom Nom</h3>
+                    <p class="atty-card__role">Partner</p>
+                    <a href="tel:7135479100" class="atty-card__phone">713-547-9100</a>
+                    <a href="mailto:email@hicksthomas.com" class="atty-card__email">Email</a>
+                </div>
+            </div>
+            
+            <!-- CARTE 9 -->
+            <div class="atty-card">
+                <div class="atty-card__img">
+                    <a href="attorney-detail.html">
+                        <img src="images/Stephen_Loftin_183R.jpg" alt="Prénom Nom" />
+                    </a>
+                </div>
+                <div class="atty-card__body">
+                    <h3 class="atty-card__name">Prénom Nom</h3>
+                    <p class="atty-card__role">Partner</p>
+                    <a href="tel:7135479100" class="atty-card__phone">713-547-9100</a>
+                    <a href="mailto:email@hicksthomas.com" class="atty-card__email">Email</a>
+                </div>
+            </div>
+            
+            <!-- CARTE 10 -->
+            <div class="atty-card">
+                <div class="atty-card__img">
+                    <a href="attorney-detail.html">
+                        <img src="images/Stephen_Loftin_183R.jpg" alt="Prénom Nom" />
+                    </a>
+                </div>
+                <div class="atty-card__body">
+                    <h3 class="atty-card__name">Prénom Nom</h3>
+                    <p class="atty-card__role">Partner</p>
+                    <a href="tel:7135479100" class="atty-card__phone">713-547-9100</a>
+                    <a href="mailto:email@hicksthomas.com" class="atty-card__email">Email</a>
+                </div>
+            </div>
+            
+            <!-- CARTE 11 -->
+            <div class="atty-card">
+                <div class="atty-card__img">
+                    <a href="attorney-detail.html">
+                        <img src="images/Stephen_Loftin_183R.jpg" alt="Prénom Nom" />
+                    </a>
+                </div>
+                <div class="atty-card__body">
+                    <h3 class="atty-card__name">Prénom Nom</h3>
+                    <p class="atty-card__role">Partner</p>
+                    <a href="tel:7135479100" class="atty-card__phone">713-547-9100</a>
+                    <a href="mailto:email@hicksthomas.com" class="atty-card__email">Email</a>
+                </div>
+            </div>
+            
+            <!-- CARTE 12 -->
+            <div class="atty-card">
+                <div class="atty-card__img">
+                    <a href="attorney-detail.html">
+                        <img src="images/Stephen_Loftin_183R.jpg" alt="Prénom Nom" />
+                    </a>
+                </div>
+                <div class="atty-card__body">
+                    <h3 class="atty-card__name">Prénom Nom</h3>
+                    <p class="atty-card__role">Partner</p>
+                    <a href="tel:7135479100" class="atty-card__phone">713-547-9100</a>
+                    <a href="mailto:email@hicksthomas.com" class="atty-card__email">Email</a>
+                </div>
+            </div>
+            <!--  CARTE 13 -->
+            <div class="atty-card">
+                <div class="atty-card__img">
+                    <a href="attorney-detail.html">
+                        <img src="images/Stephen_Loftin_183R.jpg" alt="Prénom Nom" />
+                    </a>
+                </div>
+                <div class="atty-card__body">
+                    <h3 class="atty-card__name">Prénom Nom</h3>
+                    <p class="atty-card__role">Partner</p>
+                    <a href="tel:7135479100" class="atty-card__phone">713-547-9100</a>
+                    <a href="mailto:email@hicksthomas.com" class="atty-card__email">Email</a>
+                </div>
+            </div>
+            <!-- CARTE 14 -->
+            <div class="atty-card">
+                <div class="atty-card__img">
+                    <a href="attorney-detail.html">
+                        <img src="images/Stephen_Loftin_183R.jpg" alt="Prénom Nom" />
+                    </a>
+                </div>
+                <div class="atty-card__body">
+                    <h3 class="atty-card__name">Prénom Nom</h3>
+                    <p class="atty-card__role">Partner</p>
+                    <a href="tel:7135479100" class="atty-card__phone">713-547-9100</a>
+                    <a href="mailto:email@hicksthomas.com" class="atty-card__email">Email</a>
+                </div>
+            </div>
+            <!-- CARTE 15 -->
+            <div class="atty-card">
+                <div class="atty-card__img">
+                    <a href="attorney-detail.html">
+                        <img src="images/Stephen_Loftin_183R.jpg" alt="Prénom Nom" />
+                    </a>
+                </div>
+                <div class="atty-card__body">
+                    <h3 class="atty-card__name">Prénom Nom</h3>
+                    <p class="atty-card__role">Partner</p>
+                    <a href="tel:7135479100" class="atty-card__phone">713-547-9100</a>
+                    <a href="mailto:email@hicksthomas.com" class="atty-card__email">Email</a>
+                </div>
+            </div>
+            <!-- CARTE 16 -->
+            <div class="atty-card">
+                <div class="atty-card__img">
+                    <a href="attorney-detail.html">
+                        <img src="images/Stephen_Loftin_183R.jpg" alt="Prénom Nom" />
+                    </a>
+                </div>
+                <div class="atty-card__body">
+                    <h3 class="atty-card__name">Prénom Nom</h3>
+                    <p class="atty-card__role">Partner</p>
+                    <a href="tel:7135479100" class="atty-card__phone">713-547-9100</a>
+                    <a href="mailto:email@hicksthomas.com" class="atty-card__email">Email</a>
+                </div>
+            </div>
+            <!-- CARTE 17 -->
+            <div class="atty-card">
+                <div class="atty-card__img">
+                    <a href="attorney-detail.html">
+                        <img src="images/Stephen_Loftin_183R.jpg" alt="Prénom Nom" />
+                    </a>
+                </div>
+                <div class="atty-card__body">
+                    <h3 class="atty-card__name">Prénom Nom</h3>
+                    <p class="atty-card__role">Partner</p>
+                    <a href="tel:7135479100" class="atty-card__phone">713-547-9100</a>
+                    <a href="mailto:email@hicksthomas.com" class="atty-card__email">Email</a>
+                </div>
+            </div>
+            <!-- CARTE 18 -->
+            <div class="atty-card">
+                <div class="atty-card__img">
+                    <a href="attorney-detail.html">
+                        <img src="images/Stephen_Loftin_183R.jpg" alt="Prénom Nom" />
+                    </a>
+                </div>
+                <div class="atty-card__body">
+                    <h3 class="atty-card__name">Prénom Nom</h3>
+                    <p class="atty-card__role">Partner</p>
+                    <a href="tel:7135479100" class="atty-card__phone">713-547-9100</a>
+                    <a href="mailto:email@hicksthomas.com" class="atty-card__email">Email</a>
+                </div>
+            </div>
+            <!-- CARTE 19 -->
+            <div class="atty-card">
+                <div class="atty-card__img">
+                    <a href="attorney-detail.html">
+                        <img src="images/Stephen_Loftin_183R.jpg" alt="Prénom Nom" />
+                    </a>
+                </div>
+                <div class="atty-card__body">
+                    <h3 class="atty-card__name">Prénom Nom</h3>
+                    <p class="atty-card__role">Partner</p>
+                    <a href="tel:7135479100" class="atty-card__phone">713-547-9100</a>
+                    <a href="mailto:email@hicksthomas.com" class="atty-card__email">Email</a>
+                </div>
+            </div>
+            <!-- CARTE 20 -->
+            <div class="atty-card">
+                <div class="atty-card__img">
+                    <a href="attorney-detail.html">
+                        <img src="images/Stephen_Loftin_183R.jpg" alt="Prénom Nom" />
+                    </a>
+                </div>
+                <div class="atty-card__body">
+                    <h3 class="atty-card__name">Prénom Nom</h3>
+                    <p class="atty-card__role">Partner</p>
+                    <a href="tel:7135479100" class="atty-card__phone">713-547-9100</a>
+                    <a href="mailto:email@hicksthomas.com" class="atty-card__email">Email</a>
+                </div>
+            </div>
+            <!-- CARTE 21 -->
+            <div class="atty-card">
+                <div class="atty-card__img">
+                    <a href="attorney-detail.html">
+                        <img src="images/Stephen_Loftin_183R.jpg" alt="Prénom Nom" />
+                    </a>
+                </div>
+                <div class="atty-card__body">
+                    <h3 class="atty-card__name">Prénom Nom</h3>
+                    <p class="atty-card__role">Partner</p>
+                    <a href="tel:7135479100" class="atty-card__phone">713-547-9100</a>
+                    <a href="mailto:email@hicksthomas.com" class="atty-card__email">Email</a>
+                </div>
+            </div>
+            <!-- CARTE 22 -->
+            <div class="atty-card">
+                <div class="atty-card__img">
+                    <a href="attorney-detail.html">
+                        <img src="images/Stephen_Loftin_183R.jpg" alt="Prénom Nom" />
+                    </a>
+                </div>
+                <div class="atty-card__body">
+                    <h3 class="atty-card__name">Prénom Nom</h3>
+                    <p class="atty-card__role">Partner</p>
+                    <a href="tel:7135479100" class="atty-card__phone">713-547-9100</a>
+                    <a href="mailto:email@hicksthomas.com" class="atty-card__email">Email</a>
+                </div>
+            </div>
+            <!-- CARTE 23 -->
+            <div class="atty-card">
+                <div class="atty-card__img">
+                    <a href="attorney-detail.html">
+                        <img src="images/Stephen_Loftin_183R.jpg" alt="Prénom Nom" />
+                    </a>
+                </div>
+                <div class="atty-card__body">
+                    <h3 class="atty-card__name">Prénom Nom</h3>
+                    <p class="atty-card__role">Partner</p>
+                    <a href="tel:7135479100" class="atty-card__phone">713-547-9100</a>
+                    <a href="mailto:email@hicksthomas.com" class="atty-card__email">Email</a>
+                </div>
+            </div>
+            <!-- CARTE 24 -->
+            <div class="atty-card">
+                <div class="atty-card__img">
+                    <a href="attorney-detail.html">
+                        <img src="images/Stephen_Loftin_183R.jpg" alt="Prénom Nom" />
+                    </a>
+                </div>
+                <div class="atty-card__body">
+                    <h3 class="atty-card__name">Prénom Nom</h3>
+                    <p class="atty-card__role">Partner</p>
+                    <a href="tel:7135479100" class="atty-card__phone">713-547-9100</a>
+                    <a href="mailto:email@hicksthomas.com" class="atty-card__email">Email</a>
+                </div>
+            </div>
+            <!-- CARTE 25 -->
+            <div class="atty-card">
+                <div class="atty-card__img">
+                    <a href="attorney-detail.html">
+                        <img src="images/Stephen_Loftin_183R.jpg" alt="Prénom Nom" />
+                    </a>
+                </div>
+                <div class="atty-card__body">
+                    <h3 class="atty-card__name">Prénom Nom</h3>
+                    <p class="atty-card__role">Partner</p>
+                    <a href="tel:7135479100" class="atty-card__phone">713-547-9100</a>
+                    <a href="mailto:email@hicksthomas.com" class="atty-card__email">Email</a>
+                </div>
+            </div>
+            <!-- CARTE 26 -->
+            <div class="atty-card">
+                <div class="atty-card__img">
+                    <a href="attorney-detail.html">
+                        <img src="images/Stephen_Loftin_183R.jpg" alt="Prénom Nom" />
+                    </a>
+                </div>
+                <div class="atty-card__body">
+                    <h3 class="atty-card__name">Prénom Nom</h3>
+                    <p class="atty-card__role">Partner</p>
+                    <a href="tel:7135479100" class="atty-card__phone">713-547-9100</a>
+                    <a href="mailto:email@hicksthomas.com" class="atty-card__email">Email</a>
+                </div>
+            </div>
+            <!-- CARTE 27 -->
+            <div class="atty-card">
+                <div class="atty-card__img">
+                    <a href="attorney-detail.html">
+                        <img src="images/Stephen_Loftin_183R.jpg" alt="Prénom Nom" />
+                    </a>
+                </div>
+                <div class="atty-card__body">
+                    <h3 class="atty-card__name">Prénom Nom</h3>
+                    <p class="atty-card__role">Partner</p>
+                    <a href="tel:7135479100" class="atty-card__phone">713-547-9100</a>
+                    <a href="mailto:email@hicksthomas.com" class="atty-card__email">Email</a>
+                </div>
+            </div>
+            <!-- CARTE 28 -->
+            <div class="atty-card">
+                <div class="atty-card__img">
+                    <a href="attorney-detail.html">
+                        <img src="images/Stephen_Loftin_183R.jpg" alt="Prénom Nom" />
+                    </a>
+                </div>
+                <div class="atty-card__body">
+                    <h3 class="atty-card__name">Prénom Nom</h3>
+                    <p class="atty-card__role">Partner</p>
+                    <a href="tel:7135479100" class="atty-card__phone">713-547-9100</a>
+                    <a href="mailto:email@hicksthomas.com" class="atty-card__email">Email</a>
+                </div>
+            </div>
+            <!-- CARTE 29 -->
+            <div class="atty-card">
+                <div class="atty-card__img">
+                    <a href="attorney-detail.html">
+                        <img src="images/Stephen_Loftin_183R.jpg" alt="Prénom Nom" />
+                    </a>
+                </div>
+                <div class="atty-card__body">
+                    <h3 class="atty-card__name">Prénom Nom</h3>
+                    <p class="atty-card__role">Partner</p>
+                    <a href="tel:7135479100" class="atty-card__phone">713-547-9100</a>
+                    <a href="mailto:email@hicksthomas.com" class="atty-card__email">Email</a>
+                </div>
+            </div>
+            <!-- CARTE 30 -->
+            <div class="atty-card">
+                <div class="atty-card__img">
+                    <a href="attorney-detail.html">
+                        <img src="images/Stephen_Loftin_183R.jpg" alt="Prénom Nom" />
+                    </a>
+                </div>
+                <div class="atty-card__body">
+                    <h3 class="atty-card__name">Prénom Nom</h3>
+                    <p class="atty-card__role">Partner</p>
+                    <a href="tel:7135479100" class="atty-card__phone">713-547-9100</a>
+                    <a href="mailto:email@hicksthomas.com" class="atty-card__email">Email</a>
+                </div>
+            </div>
+            <!-- CARTE 31 -->
+            <div class="atty-card">
+                <div class="atty-card__img">
+                    <a href="attorney-detail.html">
+                        <img src="images/Stephen_Loftin_183R.jpg" alt="Prénom Nom" />
+                    </a>
+                </div>
+                <div class="atty-card__body">
+                    <h3 class="atty-card__name">Prénom Nom</h3>
+                    <p class="atty-card__role">Partner</p>
+                    <a href="tel:7135479100" class="atty-card__phone">713-547-9100</a>
+                    <a href="mailto:email@hicksthomas.com" class="atty-card__email">Email</a>
+                </div>
+            </div>
+            <!-- CARTE 32 -->
+            <div class="atty-card">
+                <div class="atty-card__img">
+                    <a href="attorney-detail.html">
+                        <img src="images/Stephen_Loftin_183R.jpg" alt="Prénom Nom" />
+                    </a>
+                </div>
+                <div class="atty-card__body">
+                    <h3 class="atty-card__name">Prénom Nom</h3>
+                    <p class="atty-card__role">Partner</p>
+                    <a href="tel:7135479100" class="atty-card__phone">713-547-9100</a>
+                    <a href="mailto:email@hicksthomas.com" class="atty-card__email">Email</a>
+                </div>
+            </div>
+            <!-- CARTE 33 -->
+            <div class="atty-card">
+                <div class="atty-card__img">
+                    <a href="attorney-detail.html">
+                        <img src="images/Stephen_Loftin_183R.jpg" alt="Prénom Nom" />
+                    </a>
+                </div>
+                <div class="atty-card__body">
+                    <h3 class="atty-card__name">Prénom Nom</h3>
+                    <p class="atty-card__role">Partner</p>
+                    <a href="tel:7135479100" class="atty-card__phone">713-547-9100</a>
+                    <a href="mailto:email@hicksthomas.com" class="atty-card__email">Email</a>
+                </div>
+            </div>
+            <!-- CARTE 34 -->
+            <div class="atty-card">
+                <div class="atty-card__img">
+                    <a href="attorney-detail.html">
+                        <img src="images/Stephen_Loftin_183R.jpg" alt="Prénom Nom" />
+                    </a>
+                </div>
+                <div class="atty-card__body">
+                    <h3 class="atty-card__name">Prénom Nom</h3>
+                    <p class="atty-card__role">Partner</p>
+                    <a href="tel:7135479100" class="atty-card__phone">713-547-9100</a>
+                    <a href="mailto:email@hicksthomas.com" class="atty-card__email">Email</a>
+                </div>
+            </div>
+            <!-- CARTE 35 -->
+            <div class="atty-card">
+                <div class="atty-card__img">
+                    <a href="attorney-detail.html">
+                        <img src="images/Stephen_Loftin_183R.jpg" alt="Prénom Nom" />
+                    </a>
+                </div>
+                <div class="atty-card__body">
+                    <h3 class="atty-card__name">Prénom Nom</h3>
+                    <p class="atty-card__role">Partner</p>
+                    <a href="tel:7135479100" class="atty-card__phone">713-547-9100</a>
+                    <a href="mailto:email@hicksthomas.com" class="atty-card__email">Email</a>
+                </div>
+            </div>
+            <!-- CARTE 36 -->
+            <div class="atty-card">
+                <div class="atty-card__img">
+                    <a href="attorney-detail.html">
+                        <img src="images/Stephen_Loftin_183R.jpg" alt="Prénom Nom" />
+                    </a>
+                </div>
+                <div class="atty-card__body">
+                    <h3 class="atty-card__name">Prénom Nom</h3>
+                    <p class="atty-card__role">Partner</p>
+                    <a href="tel:7135479100" class="atty-card__phone">713-547-9100</a>
+                    <a href="mailto:email@hicksthomas.com" class="atty-card__email">Email</a>
+                </div>
+            </div>
+            <!-- CARTE 37 -->
+            <div class="atty-card">
+                <div class="atty-card__img">
+                    <a href="attorney-detail.html">
+                        <img src="images/Stephen_Loftin_183R.jpg" alt="Prénom Nom" />
+                    </a>
+                </div>
+                <div class="atty-card__body">
+                    <h3 class="atty-card__name">Prénom Nom</h3>
+                    <p class="atty-card__role">Partner</p>
+                    <a href="tel:7135479100" class="atty-card__phone">713-547-9100</a>
+                    <a href="mailto:email@hicksthomas.com" class="atty-card__email">Email</a>
+                </div>
+            </div>
+            <!-- CARTE 38 -->
+            <div class="atty-card">
+                <div class="atty-card__img">
+                    <a href="attorney-detail.html">
+                        <img src="images/Stephen_Loftin_183R.jpg" alt="Prénom Nom" />
+                    </a>
+                </div>
+                <div class="atty-card__body">
+                    <h3 class="atty-card__name">Prénom Nom</h3>
+                    <p class="atty-card__role">Partner</p>
+                    <a href="tel:7135479100" class="atty-card__phone">713-547-9100</a>
+                    <a href="mailto:email@hicksthomas.com" class="atty-card__email">Email</a>
+                </div>
+            </div>
+            <!-- CARTE 39 -->
+            <div class="atty-card">
+                <div class="atty-card__img">
+                    <a href="attorney-detail.html">
+                        <img src="images/Stephen_Loftin_183R.jpg" alt="Prénom Nom" />
+                    </a>
+                </div>
+                <div class="atty-card__body">
+                    <h3 class="atty-card__name">Prénom Nom</h3>
+                    <p class="atty-card__role">Partner</p>
+                    <a href="tel:7135479100" class="atty-card__phone">713-547-9100</a>
+                    <a href="mailto:email@hicksthomas.com" class="atty-card__email">Email</a>
+                </div>
+            </div>
+            <!-- CARTE 40 -->
+            <div class="atty-card">
+                <div class="atty-card__img">
+                    <a href="attorney-detail.html">
+                        <img src="images/Stephen_Loftin_183R.jpg" alt="Prénom Nom" />
+                    </a>
+                </div>
+                <div class="atty-card__body">
+                    <h3 class="atty-card__name">Prénom Nom</h3>
+                    <p class="atty-card__role">Partner</p>
+                    <a href="tel:7135479100" class="atty-card__phone">713-547-9100</a>
+                    <a href="mailto:email@hicksthomas.com" class="atty-card__email">Email</a>
+                </div>
+            </div>
+            <!-- CARTE 41 -->
+            <div class="atty-card">
+                <div class="atty-card__img">
+                    <a href="attorney-detail.html">
+                        <img src="images/Stephen_Loftin_183R.jpg" alt="Prénom Nom" />
+                    </a>
+                </div>
+                <div class="atty-card__body">
+                    <h3 class="atty-card__name">Prénom Nom</h3>
+                    <p class="atty-card__role">Partner</p>
+                    <a href="tel:7135479100" class="atty-card__phone">713-547-9100</a>
+                    <a href="mailto:email@hicksthomas.com" class="atty-card__email">Email</a>
+                </div>
+            </div>
+            <!-- CARTE42 -->
+            <div class="atty-card">
+                <div class="atty-card__img">
+                    <a href="attorney-detail.html">
+                        <img src="images/Stephen_Loftin_183R.jpg" alt="Prénom Nom" />
+                    </a>
+                </div>
+                <div class="atty-card__body">
+                    <h3 class="atty-card__name">Prénom Nom</h3>
+                    <p class="atty-card__role">Partner</p>
+                    <a href="tel:7135479100" class="atty-card__phone">713-547-9100</a>
+                    <a href="mailto:email@hicksthomas.com" class="atty-card__email">Email</a>
+                </div>
+            </div>
+            <!-- CARTE 43 -->
+            <div class="atty-card">
+                <div class="atty-card__img">
+                    <a href="attorney-detail.html">
+                        <img src="images/Stephen_Loftin_183R.jpg" alt="Prénom Nom" />
+                    </a>
+                </div>
+                <div class="atty-card__body">
+                    <h3 class="atty-card__name">Prénom Nom</h3>
+                    <p class="atty-card__role">Partner</p>
+                    <a href="tel:7135479100" class="atty-card__phone">713-547-9100</a>
+                    <a href="mailto:email@hicksthomas.com" class="atty-card__email">Email</a>
+                </div>
+            </div>
+            <!-- CARTE 44 -->
+            <div class="atty-card">
+                <div class="atty-card__img">
+                    <a href="attorney-detail.html">
+                        <img src="images/Stephen_Loftin_183R.jpg" alt="Prénom Nom" />
+                    </a>
+                </div>
+                <div class="atty-card__body">
+                    <h3 class="atty-card__name">Prénom Nom</h3>
+                    <p class="atty-card__role">Partner</p>
+                    <a href="tel:7135479100" class="atty-card__phone">713-547-9100</a>
+                    <a href="mailto:email@hicksthomas.com" class="atty-card__email">Email</a>
+                </div>
+            </div>
+            
+            
+        </div>
+    </section>
+    
+    <!-- FOOTER -->
+    <footer class="footer">
+        <p>&copy; 2024 Hicks Thomas LLP. All Rights Reserved.</p>
+    </footer>
+    
+</body>
+</html>
