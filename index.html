@@ -7,143 +7,170 @@
     <link rel="stylesheet" href="css/style.css" />
 </head>
 <body>
-
-    <!-- ========================================
-         HEADER — Barre de navigation en haut
-         Elle contient le logo et le menu
-    ======================================== -->
+    
+    <!-- CHECKBOX CACHÉE — placée ici tout en haut du body pour que le sélecteur CSS ~ puisse atteindre
+    le drawer et l'overlay qui sont ses frères directs -->
+    <input type="checkbox" id="drawerToggle" class="drawer__checkbox" />
+    
+    <!-- ======================HEADER========================= -->
     <header class="header">
         <div class="header__inner">
+            
             <a href="index.html" class="header__logo">
                 <img src="images/LOGO.png" alt="Hicks Thomas LLP" />
             </a>
-            <!-- Bouton burger pour mobile (3 traits) -->
-            <button class="header__burger" aria-label="Menu">
-                <span></span><span></span><span></span>
-            </button>
-            <!-- Menu de navigation principal -->
+            
+            <label for="drawerToggle" class="header__burger" aria-label="Ouvrir le menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </label>
+            
             <nav class="header__nav">
                 <ul class="nav__list">
-                    <li class="nav__item nav__item--active"><a href="index.html" class="nav__link">Home</a></li>
-                    <li class="nav__item"><a href="attorneys.html" class="nav__link">Attorneys</a></li>
-                    <li class="nav__item"><a href="#" class="nav__link">Practice Areas ▾</a></li>
-                    <li class="nav__item"><a href="#" class="nav__link">News</a></li>
-                    <li class="nav__item"><a href="contact.html" class="nav__link">Contact</a></li>
+                    <li class="nav__item nav__item--active">
+                        <a href="index.html" class="nav__link">Home</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="attorneys.html" class="nav__link">Attorneys</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="#" class="nav__link">Practice Areas ▾</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="#" class="nav__link">News</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="contact.html" class="nav__link">Contact</a>
+                    </li>
                 </ul>
             </nav>
+            
         </div>
     </header>
+    
+    <!-- =================== DRAWER MOBILE — frère direct de la checkbox ========= -->
+    <div class="mobile-drawer">
+        
+        <label for="drawerToggle" class="mobile-drawer__close">&#x2715;</label>
+        
+        <nav>
+            <ul class="mobile-drawer__list">
+                <li>
+                    <a href="index.html" class="mobile-drawer__link mobile-drawer__link--active">Home</a>
+                </li>
+                <li>
+                    <a href="attorneys.html" class="mobile-drawer__link">Attorneys</a>
+                </li>
+                <li>
+                    <a href="#" class="mobile-drawer__link">Practice Areas</a>
+                </li>
+                <li>
+                    <a href="#" class="mobile-drawer__link">News</a>
+                </li>
+                <li>
+                    <a href="contact.html" class="mobile-drawer__link">Contact</a>
+                </li>
+            </ul>
+        </nav>
+        
+    </div>
+    <!-- Overlay — frère direct de la checkbox — cliquer ferme le drawer -->
+    <label for="drawerToggle" class="mobile-overlay"></label>
+    
+    <!-- ================== HERO =================== -->
+<section class="hero">
 
-    <!-- ========================================
-         HERO — Grande section d'accueil
-         Avec une vidéo en arrière-plan,
-         un titre, un sous-titre et des boutons
-    ======================================== -->
-    <section class="hero">
-        <video class="hero__video" autoplay muted loop playsinline>
-            <source src="images/video/video.mp4" type="video/mp4">
-        </video>
-        <!-- Couche sombre par dessus la vidéo pour lisibilité -->
-        <div class="hero__overlay"></div>
-        <div class="hero__content">
-            <h1 class="hero__title">Hustle Never Sleeps.</h1>
-            <p class="hero__sub">
-                Houston's relentless pace demands a legal team that never quits.
-                We are around-the-clock advocates, providing unwavering support when you need it most.
-            </p>
-            <div class="hero__btns">
-                <a href="contact.html" class="btn btn--blue">Contact Hicks Thomas ➜</a>
-                <a href="#spotlight" class="btn btn--dark">More About Us ➜</a>
-            </div>
+    <!-- Vidéo en arrière-plan -->
+    <video class="hero__video" autoplay muted loop playsinline>
+        <source src="images/video/video.mp4" type="video/mp4">
+    </video>
+
+    <!-- Couche sombre par-dessus -->
+    <div class="hero__overlay"></div>
+
+    <!-- Contenu -->
+    <div class="hero__content">
+        <span class="hero__label">Trial Attorneys</span>
+        <h1 class="hero__title">Hicks Thomas LLP</h1>
+        <div class="hero__divider"></div>
+        <p class="hero__text">
+            A premier litigation firm with decades of experience representing clients in
+            complex commercial, energy, and personal injury matters.
+        </p>
+        <div class="hero__btns">
+            <a href="attorneys.html" class="btn btn--blue">Meet Our Attorneys</a>
+            <a href="#contact" class="btn btn--outline-white">Contact Us</a>
         </div>
-    </section>
+    </div>
 
-    <!-- ========================================
-         INTRO — Section de présentation
-         Texte à gauche, citation à droite
-    ======================================== -->
+</section>
+
+    <!-- ================== INTRO ==================== -->
     <section class="intro">
         <div class="intro__container">
             <div class="intro__left">
-                <a href="#" class="intro__label">FROM THE BOARD ROOM TO THE COURTROOM →</a>
-                <h2 class="intro__title">Texas Trial Lawyers</h2>
+                <span class="intro__label">About the Firm</span>
+                <h2 class="intro__title">Decades of Trial Excellence</h2>
                 <p class="intro__text">
-                    Our litigation strategy is always crafted with your business objectives in mind. We
-                    invest the time to learn your business and understand your goals before
-                    developing our litigation game plan. This knowledge enables us to put you in the
-                    best position for success in the world of dispute resolution.
+                    Hicks Thomas LLP is a litigation boutique with offices across Texas and California.
+                    We represent clients in high-stakes disputes involving energy, commercial contracts,
+                    personal injury, and more.
                 </p>
                 <p class="intro__text">
-                    We know that the realm of <a href="#" class="intro__link">business litigation</a> and disputes can be uncomfortable.
-                    That is why our first question is always "What can we do to help?" Our second
-                    question is always "What can we do better?" Knowing the answers to these
-                    questions helps solidify our relationships with our client partners.
+                    Our attorneys have tried hundreds of cases to verdict and recovered billions of dollars
+                    for our clients. Learn more about our <a href="#" class="intro__link">practice areas</a>
+                    or <a href="attorneys.html" class="intro__link">meet our team</a>.
                 </p>
             </div>
             <div class="intro__right">
-                <!-- Citation de Chambers USA -->
                 <blockquote class="intro__quote">
-                    <span class="intro__qmark intro__qmark--open">❝</span>
-                    Hicks Thomas LLP is an accomplished team of commercial litigators with a wealth of trial experience.
-                    <span class="intro__qmark intro__qmark--close">❞</span>
-                    <cite class="intro__cite">Chambers USA</cite>
+                    <span class="intro__qmark">"</span>
+                     Hicks Thomas LLP is an accomplished team of commercial litigators with a wealth of trial experience
+                    <span class="intro__qmark">"</span>
+                    <cite class="intro__cite">— John Doe, Managing Partner</cite>
                 </blockquote>
             </div>
         </div>
     </section>
-
-    <!-- ========================================
-         SPOTLIGHT — Bande bleue avec photo
-         Photo d'un avocat à gauche,
-         texte de présentation à droite
-    ======================================== -->
-    <section class="spotlight" id="spotlight">
+    
+    <!-- ============== SPOTLIGHT ================== -->
+    <section class="spotlight">
         <div class="spotlight__container">
             <div class="spotlight__left">
                 <div class="spotlight__img-wrap">
-                    <img src="images/CourtnetErvin.jpg61.jpg" alt="John B. Thomas" />
-                    <span class="spotlight__name">JOHN B. THOMAS</span>
+                    <img src="images/EricGrantFINAL.jpg" alt="Featured Attorney" />
+                    <span class="spotlight__name">John Doe — Managing Partner</span>
                 </div>
             </div>
+            
             <div class="spotlight__right">
-                <a href="#" class="spotlight__label">A Unique Perspective →</a>
-                <h2 class="spotlight__title">Houston's Top Litigation Attorneys</h2>
+                <span class="spotlight__label">Attorney Spotlight</span>
+                <h2 class="spotlight__title">John Doe</h2>
                 <p class="spotlight__text">
-                    How do our clients describe us? They call us sophisticated legal strategists and
-                    creative problem solvers, bringing unique perspectives to every case. Our Houston
-                    attorneys' diverse experience and proven results offer peace of mind, even in
-                    high-stakes situations. We have the resources to handle complex cases while
-                    providing personalized attention to your company's needs.
+                    John has spent over 30 years in the courtroom, securing landmark verdicts
+                    in energy litigation and complex commercial disputes.
                 </p>
-                <a href="attorneys.html" class="btn btn--outline-white">⏵ MEET OUR ATTORNEYS</a>
+                <a href="attorneys.html" class="btn btn--outline-white">View Full Profile</a>
             </div>
         </div>
     </section>
-
-    <!-- ========================================
-         LEGACY — Section texte de présentation
-         du cabinet et de son historique
-    ======================================== -->
-    <section class="legacy" id="legacy">
+    
+    <!-- ============= LEGACY =================== -->
+    <section class="legacy">
         <div class="legacy__container">
-            <a href="#" class="section-label section-label--blue">OUR WORK →</a>
-            <h2 class="section-title section-title--dark">A Legacy of Winning</h2>
+            <span class="section-label section-label--blue">Our History</span>
+            <h2 class="section-title section-title--dark">A Legacy of Results</h2>
             <p class="legacy__text">
-                Hicks Thomas LLP is a litigation boutique with extensive expertise across a wide range of industries.
-                We represent both plaintiffs and defendants in business and tort litigation. Our experience includes
-                energy, environmental and toxic torts, antitrust and anti-competitive practices, employment and labor
-                disputes, as well as product liability cases. Since our founding in 1997, we have consistently
-                delivered successful results in complex cases, building a reputation for excellence, efficiency,
-                and outstanding client service.
+                Founded in Houston, Texas, Hicks Thomas LLP has grown from a small litigation
+                practice into one of the most respected trial firms in the country. Our record
+                speaks for itself — billions recovered, hundreds of verdicts, and a reputation
+                built on integrity and excellence.
             </p>
         </div>
     </section>
-
-    <!-- ========================================
-         PRACTICE CARDS — Grille des domaines
-         de pratique du cabinet
-         Chaque carte = un domaine juridique
-    ======================================== -->
+    
+    <!-- =================== PRACTICE CARDS =================== -->
     <section class="practice-cards">
         <div class="practice-cards__grid">
 
@@ -289,104 +316,92 @@
 
         </div>
     </section>
-
-    <!-- ========================================
-         LOGOS BAR — Bande de logos/certifications
-         Les images sont dans le dossier images/
-    ======================================== -->
+    <!-- ===================== LOGOS BAR ================ -->
     <section class="logos-bar">
         <div class="logos-bar__container">
-            <img src="images/bestlawfirm-2026_300x273-2.png" alt="bestlawfirm" class="logos-bar__img" />
-            <img src="images/Cross-Border-Advisory-Solutions-Member-Firm.webp" alt="Cross Border Advisory Solutions" class="logos-bar__img" />
+            <img src="images/bestlawfirm-2026_300x273-2.png" alt="Certification 1" class="logos-bar__img" />
+            <img src="images/AVP_white.png" alt="Certification 2" class="logos-bar__img" />
+            <img src="images/Cross-Border-Advisory-Solutions-Member-Firm.webp" alt="Certification 3" class="logos-bar__img" />
+            <img src="images/Hicks-Chambers-2024.png" alt="Certification 4" class="logos-bar__img" />
         </div>
     </section>
-
-    <!-- ========================================
-         FOOTER — Pied de page
-         Logo + liens rapides + coordonnées
-    ======================================== -->
-<footer class="footer">
-
-    <!-- LOGO -->
-    <div class="footer__logo-wrap">
-        <img src="images/LOGO.png" alt="Hicks Thomas LLP" class="footer__logo" />
-    </div>
-
-    <!-- OFFICES -->
-    <div class="footer__offices">
-
-        <div class="footer__office">
-            <h4>Houston</h4>
-            <address>700 Louisiana St.<br>Suite 2300<br>Houston, TX 77002</address>
-            <a href="tel:7135479100">713-547-9100</a>
-            <a href="https://maps.google.com/?q=700+Louisiana+St+Suite+2300+Houston+TX+77002" target="_blank" class="footer__map">
-                📍 Map & Directions
+    
+    <!-- ================== FOOTER ==================== -->
+    <footer class="footer">
+        
+        <div class="footer__logo-wrap">
+            <img src="images/LOGO.png" alt="Hicks Thomas LLP" class="footer__logo" />
+        </div>
+        
+        <div class="footer__offices">
+            
+            <div class="footer__office">
+                <h4>Houston</h4>
+                <address>700 Louisiana St.<br>Suite 2300<br>Houston, TX 77002</address>
+                <a href="tel:7133153535" class="footer__phone">713-315-3535</a>
+                <a href="https://maps.google.com/?q=700+Louisiana+St+Suite+2300+Houston+TX+77002" target="_blank" class="footer__map">📍 Map &amp; Directions</a>
+            </div>
+            
+            <div class="footer__office">
+                <h4>Austin</h4>
+                <address>400 W. 15th St.<br>Suite 1450<br>Austin, TX 78701</address>
+                <a href="tel:5124782400" class="footer__phone">512-478-2400</a>
+                <a href="https://maps.google.com/?q=400+W+15th+St+Suite+1450+Austin+TX+78701" target="_blank" class="footer__map">📍 Map &amp; Directions</a>
+            </div>
+            
+            <div class="footer__office">
+                <h4>Amarillo</h4>
+                <address>619 S. Tyler St.<br>Suite 80B<br>Amarillo, TX 79101</address>
+                <a href="tel:8063109990" class="footer__phone">806-310-9990</a>
+                <a href="https://maps.google.com/?q=619+S+Tyler+St+Suite+80B+Amarillo+TX+79101" target="_blank" class="footer__map">📍 Map &amp; Directions</a>
+            </div>
+            
+            <div class="footer__office">
+                <h4>Beaumont</h4>
+                <address>2615 Calder Ave.<br>Suite 720<br>Beaumont, TX 77702</address>
+                <a href="tel:4092417252" class="footer__phone">409-241-7252</a>
+                <a href="https://maps.google.com/?q=2615+Calder+Ave+Suite+720+Beaumont+TX+77702" target="_blank" class="footer__map">📍 Map &amp; Directions</a>
+            </div>
+            
+            <div class="footer__office">
+                <h4>Sacramento</h4>
+                <address>701 University Ave.<br>Suite 106<br>Sacramento, CA 95825</address>
+                <a href="tel:9164474900" class="footer__phone">916-447-4900</a>
+                <a href="https://maps.google.com/?q=701+University+Ave+Suite+106+Sacramento+CA+95825" target="_blank" class="footer__map">📍 Map &amp; Directions</a>
+            </div>
+            
+        </div>
+        
+        <div class="footer__social">
+            <a href="https://instagram.com" target="_blank" aria-label="Instagram">
+                <img src="images/instagram.png" alt="Instagram" />
+            </a>
+            <a href="https://dribbble.com" target="_blank" aria-label="Dribbble">
+                <img src="images/dribbble.png" alt="Dribbble" />
+            </a>
+            <a href="https://x.com" target="_blank" aria-label="Twitter">
+                <img src="images/twitter.png" alt="Twitter" />
             </a>
         </div>
-
-        <div class="footer__office">
-            <h4>Austin</h4>
-            <address>111 Congress Ave.<br>Suite 1010<br>Austin, TX 78701</address>
-            <a href="tel:5128277990">512-827-7990</a>
-            <a href="https://maps.google.com/?q=111+Congress+Ave+Suite+1010+Austin+TX+78701" target="_blank" class="footer__map">
-                📍 Map & Directions
-            </a>
+        
+        <div class="footer__disclaimer">
+            <p>
+                UNLESS OTHERWISE NOTED, OUR LAWYERS ARE NOT CERTIFIED BY THE TEXAS BOARD OF LEGAL
+                SPECIALIZATION. The publications contained in this site do not constitute legal advice.
+                Legal advice can only be given with knowledge of the client's specific facts. By putting
+                these publications on our website, we do not intend to create a lawyer-client relationship
+                with the user. Materials may not reflect the most current legal developments, verdicts or
+                settlements. This information should in no way be taken as an indication for future results.
+            </p>
         </div>
-
-        <div class="footer__office">
-            <h4>Amarillo</h4>
-            <address>619 S. Tyler St.<br>Suite 80B<br>Amarillo, TX 79101</address>
-            <a href="tel:8063109990">806-310-9990</a>
-            <a href="https://maps.google.com/?q=619+S+Tyler+St+Suite+80B+Amarillo+TX+79101" target="_blank" class="footer__map">
-                📍 Map & Directions
-            </a>
-        </div>
-
-        <div class="footer__office">
-            <h4>Beaumont</h4>
-            <address>2615 Calder Ave.<br>Suite 720<br>Beaumont, TX 77702</address>
-            <a href="tel:4092417252">409-241-7252</a>
-            <a href="https://maps.google.com/?q=2615+Calder+Ave+Suite+720+Beaumont+TX+77702" target="_blank" class="footer__map">
-                📍 Map & Directions
-            </a>
-        </div>
-
-        <div class="footer__office">
-            <h4>Sacramento</h4>
-            <address>701 University Ave.<br>Suite 106<br>Sacramento, CA 95825</address>
-            <a href="tel:9164474900">916-447-4900</a>
-            <a href="https://maps.google.com/?q=701+University+Ave+Suite+106+Sacramento+CA+95825" target="_blank" class="footer__map">
-                📍 Map & Directions
-            </a>
-        </div>
-
-    </div>
-
-    <!-- SOCIAL ICONS -->
-    <div class="footer__social">
-
-        <a href="https://instagram.com" target="_blank" aria-label="Instagram">
-            <img src="images/instagram.png" alt="Instagram" />
-        </a>
-        <a href="https://x.com" target="_blank" aria-label="X">
-            <img src="images/dribbble.png" alt="X" />
-        </a>
-        <a href="https://x.com" target="_blank" aria-label="twitter">
-            <img src="images/twitter.png" alt="twitter" />
-        </a>
-    </div>
-
-    <!-- DISCLAIMER -->
-    <div class="footer__disclaimer">
-        <p>UNLESS OTHERWISE NOTED, OUR LAWYERS ARE NOT CERTIFIED BY THE TEXAS BOARD OF LEGAL SPECIALIZATION. 
-        The publications contained in this site do not constitute legal advice. Legal advice can only be with 
-        knowledge of the clients specific facts. By putting these publications on our website, we do not intend 
-        to create a lawyer-client relationship with the user. Materials may not reflect the most current legal 
-        developments, verdicts or settlements. This information should in no way be taken as an indication for 
-        future results.</p>
-    </div>
-
-</footer>
-
+        
+    </footer>
+    
 </body>
 </html>
+
+
+
+
+
+

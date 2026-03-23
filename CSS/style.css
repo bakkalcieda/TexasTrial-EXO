@@ -1,12 +1,11 @@
-/* ============================================
-RESET
-============================================ */
+/* =================== RESET ================== */
 *, *::before, *::after {
     box-sizing: border-box;
     margin: 0;
     padding: 0;
 }
 
+/* Avec scroll smooth → la page glisse en douceur vers la cible */
 html { scroll-behavior: smooth; }
 
 body {
@@ -27,9 +26,7 @@ img {
     max-width: 100%;
 }
 
-/* ============================================
-UTILITAIRES — LABEL DE SECTION
-============================================ */
+/* ================== UTILITAIRES — LABEL DE SECTION ================= */
 .section-label {
     display: inline-block;
     font-size: 12px;
@@ -39,16 +36,10 @@ UTILITAIRES — LABEL DE SECTION
     margin-bottom: 10px;
 }
 
-.section-label--blue { 
-    color: #1a3db5;
-}
-.section-label--gold { 
-    color: #b8973a;
-}
+.section-label--blue { color: #1a3db5; }
+.section-label--gold { color: #b8973a; }
 
-/* ============================================
-UTILITAIRES — TITRE DE SECTION
-============================================ */
+/* ==========  UTILITAIRES — TITRE DE SECTION ================ */
 .section-title {
     font-family: Georgia, 'Times New Roman', serif;
     font-size: 42px;
@@ -57,19 +48,11 @@ UTILITAIRES — TITRE DE SECTION
     margin-bottom: 16px;
 }
 
-.section-title--dark  { 
-    color: #0d1e3d;
-}
-.section-title--white {
-    color: #ffffff; 
-}
-.section-title--black {
-    color: #111111;
-}
+.section-title--dark  { color: #0d1e3d; }
+.section-title--white { color: #ffffff; }
+.section-title--black { color: #111111; }
 
-/* ============================================
-UTILITAIRES — BOUTONS
-============================================ */
+/* ===========  BOUTONS =============== */
 .btn {
     display: inline-flex;
     align-items: center;
@@ -83,46 +66,96 @@ UTILITAIRES — BOUTONS
     transition: background 0.2s, color 0.2s, border-color 0.2s;
 }
 
-.btn--blue       { 
-    background: #1a3db5;
-    color: #ffffff;
-}
-.btn--blue:hover {
-    background: #0d2578;
-}
+/* optimisation code, plus jolie aussi nouvelle méthode */
+.btn--blue       { background: #1a3db5; color: #ffffff; }
+.btn--blue:hover { background: #0d2578; }
 
-.btn--dark       { 
-    background: #111111;
-    color: #ffffff;
-}
-.btn--dark:hover {
-    background: #333333;
-}
+.btn--dark       { background: #111111; color: #ffffff; }
+.btn--dark:hover { background: #333333; }
 
-.btn--gold       {
-    background: #b8973a;
-    color: #ffffff;
-    letter-spacing: 2px;
-    padding: 16px 40px;
-}
-.btn--gold:hover { 
-    background: #c9a84c; 
-}
+.btn--gold       { background: #b8973a; color: #ffffff; letter-spacing: 2px; padding: 16px 40px; }
+.btn--gold:hover { background: #c9a84c; }
 
-.btn--outline-white {
-    background: transparent;
-    color: #ffffff;
-    border: 2px solid #ffffff;
-    padding: 12px 24px;
-}
-.btn--outline-white:hover {
-    background: rgba(49, 48, 48, 0.15);
-}
+.btn--outline-white       { background: transparent; color: #ffffff; border: 2px solid #ffffff; padding: 12px 24px; }
+.btn--outline-white:hover { background: rgba(49,48,48,0.15); }
 
 /* ============================================
-HEADER
-border-top supprimé = ligne bleue disparue
+DRAWER — CHECKBOX CACHÉE
+Doit être le premier enfant du body
+pour que ~ fonctionne sur drawer et overlay
 ============================================ */
+.drawer__checkbox {
+    display: none;
+    position: absolute;
+}
+
+/* =============== DRAWER MOBILE ============== */
+.mobile-drawer {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 300px;
+    height: 100vh;
+    background: #ffffff;
+    z-index: 3000;
+    transform: translateX(-100%);
+    transition: transform 0.3s ease;
+    padding: 80px 32px 32px;
+    overflow-y: auto;
+}
+
+/* Ouverture du drawer */
+.drawer__checkbox:checked ~ .mobile-drawer {
+    transform: translateX(0);
+}
+
+.mobile-drawer__close {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    font-size: 22px;
+    color: #333333;
+    cursor: pointer;
+    line-height: 1;
+}
+
+.mobile-drawer__list {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.mobile-drawer__link {
+    display: block;
+    font-size: 15px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: #333333;
+    padding: 14px 0;
+    border-bottom: 1px solid #eeeeee;
+    transition: color 0.2s;
+}
+
+.mobile-drawer__link:hover       { color: #1a3db5; }
+.mobile-drawer__link--active     { color: #1a3db5; }
+
+/* ============= OVERLAY MOBILE ================== */
+.mobile-overlay {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.5);
+    z-index: 2000;
+    cursor: pointer;
+}
+
+/* Affichage de l'overlay */
+.drawer__checkbox:checked ~ .mobile-overlay {
+    display: block;
+}
+
+/* ============= HEADER ==================== */
 .header {
     position: fixed;
     top: 0;
@@ -147,6 +180,7 @@ border-top supprimé = ligne bleue disparue
     width: auto;
 }
 
+/* =============== BURGER ================ */
 .header__burger {
     display: flex;
     flex-direction: column;
@@ -165,9 +199,8 @@ border-top supprimé = ligne bleue disparue
     border-radius: 2px;
 }
 
-.header__nav { 
-    display: none;
-}
+/* ========== NAV DESKTOP =================== */
+.header__nav { display: none; }
 
 .nav__list {
     display: flex;
@@ -188,9 +221,7 @@ border-top supprimé = ligne bleue disparue
 .nav__link:hover,
 .nav__item--active .nav__link { color: #ffffff; }
 
-/* ============================================
-HERO
-============================================ */
+/* ================= HERO ===================== */
 .hero {
     position: relative;
     height: 100vh;
@@ -211,7 +242,7 @@ HERO
 .hero__overlay {
     position: absolute;
     inset: 0;
-    background: rgba(10, 22, 50, 0.62);
+    background: rgba(10,22,50,0.62);
 }
 
 .hero__content {
@@ -247,9 +278,7 @@ HERO
     gap: 14px;
 }
 
-/* ============================================
-INTRO
-============================================ */
+/* ================ INTRO ======================= */
 .intro {
     padding: 80px 32px;
     background: #ffffff;
@@ -323,9 +352,7 @@ INTRO
     color: #1a3db5;
 }
 
-/* ============================================
-SPOTLIGHT
-============================================ */
+/* =========== SPOTLIGHT ============= */
 .spotlight {
     background: #1e3fbb;
     padding: 80px 32px;
@@ -374,9 +401,7 @@ SPOTLIGHT
     padding: 8px 4px;
 }
 
-.spotlight__right { 
-    color: #ffffff; 
-}
+.spotlight__right { color: #ffffff; }
 
 .spotlight__label {
     display: inline-block;
@@ -402,9 +427,7 @@ SPOTLIGHT
     margin-bottom: 28px;
 }
 
-/* ============================================
-LEGACY
-============================================ */
+/* ============= LEGACY ==================== */
 .legacy {
     padding: 80px 32px 40px;
     background: #ffffff;
@@ -423,9 +446,7 @@ LEGACY
     max-width: 900px;
 }
 
-/* ============================================
-PRACTICE CARDS
-============================================ */
+/* ======= PRACTICE CARDS ========== */
 .practice-cards {
     background: #ffffff;
     padding: 0 32px 80px;
@@ -457,7 +478,6 @@ PRACTICE CARDS
     background: #eef1fb;
 }
 
-/* optimisation de lignes, nouvelle methode  */
 .pcard:hover .pcard__title { color: #1a3db5; }
 .pcard:hover .pcard__text  { color: #1a3db5; }
 .pcard:hover .pcard__hr    { border-color: #1a3db5; }
@@ -498,18 +518,13 @@ PRACTICE CARDS
     transition: color 0.2s;
 }
 
-.pcard--dark {
-    background: #1a1a1a;
-    justify-content: center;
-}
+.pcard--dark { background: #1a1a1a; justify-content: center; }
 .pcard--dark:hover { background: #2a2a2a; }
 
 .pcard__title--white { color: #ffffff !important; font-size: 22px; }
 .pcard__text--white  { color: rgba(255,255,255,0.8) !important; }
 
-/* ============================================
-LOGOS BAR
-============================================ */
+/* =============== LOGOS BAR ====================== */
 .logos-bar {
     background: #1e3fbb;
     padding: 48px 32px;
@@ -531,16 +546,13 @@ LOGOS BAR
     filter: brightness(0) invert(1);
 }
 
-/* ============================================
-FOOTER
-============================================ */
+/* ========== FOOTER ================ */
 .footer {
     background: #0a1628;
     color: rgba(255,255,255,0.75);
     padding: 64px 32px 0;
 }
 
-/* Logo centré en haut */
 .footer__logo-wrap {
     text-align: center;
     margin-bottom: 56px;
@@ -552,7 +564,6 @@ FOOTER
     display: inline-block;
 }
 
-/* Grille des 5 bureaux */
 .footer__offices {
     display: grid;
     grid-template-columns: repeat(5, 1fr);
@@ -577,7 +588,7 @@ FOOTER
     margin-bottom: 16px;
 }
 
-.footer__office .footer__phone {
+.footer__phone {
     display: block;
     color: rgba(255,255,255,0.65);
     font-size: 14px;
@@ -585,9 +596,8 @@ FOOTER
     transition: color 0.2s;
 }
 
-.footer__office .footer__phone:hover { color: #ffffff; }
+.footer__phone:hover { color: #ffffff; }
 
-/* Lien Map & Directions */
 .footer__map {
     display: inline-flex;
     align-items: center;
@@ -599,7 +609,6 @@ FOOTER
 
 .footer__map:hover { color: #ffffff; }
 
-/* Icônes réseaux sociaux */
 .footer__social {
     display: flex;
     justify-content: center;
@@ -630,7 +639,6 @@ FOOTER
     filter: brightness(0) invert(1);
 }
 
-/* Disclaimer */
 .footer__disclaimer {
     border-top: 1px solid rgba(255,255,255,0.1);
     padding: 28px 0;
@@ -646,9 +654,7 @@ FOOTER
     text-transform: uppercase;
 }
 
-/* ============================================
-RESPONSIVE — TABLETTE (768px+)
-============================================ */
+/* ========= RESPONSIVE — TABLETTE (768px+) =============== */
 @media (min-width: 768px) {
     
     .hero__title { font-size: 72px; }
@@ -674,9 +680,7 @@ RESPONSIVE — TABLETTE (768px+)
     .practice-cards__grid { grid-template-columns: repeat(2, 1fr); }
 }
 
-/* ============================================
-RESPONSIVE — DESKTOP (1024px+)
-============================================ */
+/* ======= RESPONSIVE — DESKTOP (1024px+) =========== */
 @media (min-width: 1024px) {
     
     .header__burger { display: none; }
@@ -687,9 +691,7 @@ RESPONSIVE — DESKTOP (1024px+)
     .practice-cards__grid { grid-template-columns: repeat(3, 1fr); }
 }
 
-/* ============================================
-RESPONSIVE — FOOTER TABLETTE (max 1024px)
-============================================ */
+/* =========== RESPONSIVE — FOOTER ============ */
 @media (max-width: 1024px) {
     .footer__offices { grid-template-columns: repeat(3, 1fr); }
 }
