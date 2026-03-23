@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Hicks Thomas LLP | Trial Attorneys | Houston, TX</title>
+    <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+    <!-- ========================================
+         HEADER — Barre de navigation en haut
+         Elle contient le logo et le menu
+    ======================================== -->
+    <header class="header">
+        <div class="header__inner">
+            <a href="index.html" class="header__logo">
+                <img src="images/LOGO.png" alt="Hicks Thomas LLP" />
+            </a>
+            <!-- Bouton burger pour mobile (3 traits) -->
+            <button class="header__burger" aria-label="Menu">
+                <span></span><span></span><span></span>
+            </button>
+            <!-- Menu de navigation principal -->
+            <nav class="header__nav">
+                <ul class="nav__list">
+                    <li class="nav__item nav__item--active"><a href="index.html" class="nav__link">Home</a></li>
+                    <li class="nav__item"><a href="attorneys.html" class="nav__link">Attorneys</a></li>
+                    <li class="nav__item"><a href="#" class="nav__link">Practice Areas ▾</a></li>
+                    <li class="nav__item"><a href="#" class="nav__link">News</a></li>
+                    <li class="nav__item"><a href="contact.html" class="nav__link">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- ========================================
+         HERO — Grande section d'accueil
+         Avec une vidéo en arrière-plan,
+         un titre, un sous-titre et des boutons
+    ======================================== -->
+    <section class="hero">
+        <video class="hero__video" autoplay muted loop playsinline>
+            <source src="images/video/video.mp4" type="video/mp4">
+        </video>
+        <!-- Couche sombre par dessus la vidéo pour lisibilité -->
+        <div class="hero__overlay"></div>
+        <div class="hero__content">
+            <h1 class="hero__title">Hustle Never Sleeps.</h1>
+            <p class="hero__sub">
+                Houston's relentless pace demands a legal team that never quits.
+                We are around-the-clock advocates, providing unwavering support when you need it most.
+            </p>
+            <div class="hero__btns">
+                <a href="contact.html" class="btn btn--blue">Contact Hicks Thomas ➜</a>
+                <a href="#spotlight" class="btn btn--dark">More About Us ➜</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================
+         INTRO — Section de présentation
+         Texte à gauche, citation à droite
+    ======================================== -->
+    <section class="intro">
+        <div class="intro__container">
+            <div class="intro__left">
+                <a href="#" class="intro__label">FROM THE BOARD ROOM TO THE COURTROOM →</a>
+                <h2 class="intro__title">Texas Trial Lawyers</h2>
+                <p class="intro__text">
+                    Our litigation strategy is always crafted with your business objectives in mind. We
+                    invest the time to learn your business and understand your goals before
+                    developing our litigation game plan. This knowledge enables us to put you in the
+                    best position for success in the world of dispute resolution.
+                </p>
+                <p class="intro__text">
+                    We know that the realm of <a href="#" class="intro__link">business litigation</a> and disputes can be uncomfortable.
+                    That is why our first question is always "What can we do to help?" Our second
+                    question is always "What can we do better?" Knowing the answers to these
+                    questions helps solidify our relationships with our client partners.
+                </p>
+            </div>
+            <div class="intro__right">
+                <!-- Citation de Chambers USA -->
+                <blockquote class="intro__quote">
+                    <span class="intro__qmark intro__qmark--open">❝</span>
+                    Hicks Thomas LLP is an accomplished team of commercial litigators with a wealth of trial experience.
+                    <span class="intro__qmark intro__qmark--close">❞</span>
+                    <cite class="intro__cite">Chambers USA</cite>
+                </blockquote>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================
+         SPOTLIGHT — Bande bleue avec photo
+         Photo d'un avocat à gauche,
+         texte de présentation à droite
+    ======================================== -->
+    <section class="spotlight" id="spotlight">
+        <div class="spotlight__container">
+            <div class="spotlight__left">
+                <div class="spotlight__img-wrap">
+                    <img src="images/CourtnetErvin.jpg61.jpg" alt="John B. Thomas" />
+                    <span class="spotlight__name">JOHN B. THOMAS</span>
+                </div>
+            </div>
+            <div class="spotlight__right">
+                <a href="#" class="spotlight__label">A Unique Perspective →</a>
+                <h2 class="spotlight__title">Houston's Top Litigation Attorneys</h2>
+                <p class="spotlight__text">
+                    How do our clients describe us? They call us sophisticated legal strategists and
+                    creative problem solvers, bringing unique perspectives to every case. Our Houston
+                    attorneys' diverse experience and proven results offer peace of mind, even in
+                    high-stakes situations. We have the resources to handle complex cases while
+                    providing personalized attention to your company's needs.
+                </p>
+                <a href="attorneys.html" class="btn btn--outline-white">⏵ MEET OUR ATTORNEYS</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================
+         LEGACY — Section texte de présentation
+         du cabinet et de son historique
+    ======================================== -->
+    <section class="legacy" id="legacy">
+        <div class="legacy__container">
+            <a href="#" class="section-label section-label--blue">OUR WORK →</a>
+            <h2 class="section-title section-title--dark">A Legacy of Winning</h2>
+            <p class="legacy__text">
+                Hicks Thomas LLP is a litigation boutique with extensive expertise across a wide range of industries.
+                We represent both plaintiffs and defendants in business and tort litigation. Our experience includes
+                energy, environmental and toxic torts, antitrust and anti-competitive practices, employment and labor
+                disputes, as well as product liability cases. Since our founding in 1997, we have consistently
+                delivered successful results in complex cases, building a reputation for excellence, efficiency,
+                and outstanding client service.
+            </p>
+        </div>
+    </section>
+
+    <!-- ========================================
+         PRACTICE CARDS — Grille des domaines
+         de pratique du cabinet
+         Chaque carte = un domaine juridique
+    ======================================== -->
+    <section class="practice-cards">
+        <div class="practice-cards__grid">
+
+            <!-- Carte 1 -->
+            <a href="#" class="pcard">
+                <div class="pcard__body">
+                    <h3 class="pcard__title">Appellate Litigation</h3>
+                    <p class="pcard__text">Hicks Thomas LLP specializes in appellate litigation, adeptly handling appeals of trial court rulings. Our skilled lawyers anticipate, prepare for, and successfully argue appeals, ensuring favorable outcomes in higher courts.</p>
+                </div>
+                <div class="pcard__footer">
+                    <hr class="pcard__hr"/>
+                    <span class="pcard__link">⏵ LEARN MORE</span>
+                </div>
+            </a>
+
+            <!-- Carte 2 -->
+            <a href="#" class="pcard">
+                <div class="pcard__body">
+                    <h3 class="pcard__title">Business Litigation</h3>
+                    <p class="pcard__text">Hicks Thomas LLP excels in litigating complex business disputes, devising strategic solutions tailored to your business needs, ensuring the best possible outcomes.</p>
+                </div>
+                <div class="pcard__footer">
+                    <hr class="pcard__hr"/>
+                    <span class="pcard__link">⏵ LEARN MORE</span>
+                </div>
+            </a>
+
+            <!-- Carte 3 -->
+            <a href="#" class="pcard">
+                <div class="pcard__body">
+                    <h3 class="pcard__title">Construction Litigation</h3>
+                    <p class="pcard__text">We efficiently resolve construction disputes at all stages, minimizing disruption and expense. Through negotiation, litigation, or arbitration, we protect clients' investments and relationships in the construction industry.</p>
+                </div>
+                <div class="pcard__footer">
+                    <hr class="pcard__hr"/>
+                    <span class="pcard__link">⏵ LEARN MORE</span>
+                </div>
+            </a>
+
+            <!-- Carte 4 -->
+            <a href="#" class="pcard">
+                <div class="pcard__body">
+                    <h3 class="pcard__title">Energy Litigation</h3>
+                    <p class="pcard__text">Hicks Thomas LLP's energy trial lawyers handle complex legal disputes in the high-risk oil and gas sector. With extensive court and arbitration experience, we protect your interests, minimize risk, and maximize returns.</p>
+                </div>
+                <div class="pcard__footer">
+                    <hr class="pcard__hr"/>
+                    <span class="pcard__link">⏵ LEARN MORE</span>
+                </div>
+            </a>
+
+            <!-- Carte 5 -->
+            <a href="#" class="pcard">
+                <div class="pcard__body">
+                    <h3 class="pcard__title">Environmental &amp; Natural Resources Litigation</h3>
+                    <p class="pcard__text">Hicks Thomas handles environmental claims, navigating regulations and defending businesses in air, water, soil, and groundwater litigation, backed by a proven track record of success in complex environmental cases.</p>
+                </div>
+                <div class="pcard__footer">
+                    <hr class="pcard__hr"/>
+                    <span class="pcard__link">⏵ LEARN MORE</span>
+                </div>
+            </a>
+
+            <!-- Carte 6 -->
+            <a href="#" class="pcard">
+                <div class="pcard__body">
+                    <h3 class="pcard__title">Health Care Litigation</h3>
+                    <p class="pcard__text">Hicks Thomas LLP excels in managed care litigation, representing organizations in high-stakes disputes involving ERISA, reimbursement claims, and provider networks, delivering strategic counsel and precedent-setting victories nationwide.</p>
+                </div>
+                <div class="pcard__footer">
+                    <hr class="pcard__hr"/>
+                    <span class="pcard__link">⏵ LEARN MORE</span>
+                </div>
+            </a>
+
+            <!-- Carte 7 -->
+            <a href="#" class="pcard">
+                <div class="pcard__body">
+                    <h3 class="pcard__title">Insurance Coverage Litigation</h3>
+                    <p class="pcard__text">Hicks Thomas LLP's insurance group represents insurers and reinsurers in complex coverage disputes, offering expertise in liabilities, property, and health policies, and delivering efficient, cost-effective resolutions.</p>
+                </div>
+                <div class="pcard__footer">
+                    <hr class="pcard__hr"/>
+                    <span class="pcard__link">⏵ LEARN MORE</span>
+                </div>
+            </a>
+
+            <!-- Carte 8 -->
+            <a href="#" class="pcard">
+                <div class="pcard__body">
+                    <h3 class="pcard__title">Intellectual Property &amp; Trade Secret Litigation</h3>
+                    <p class="pcard__text">Hicks Thomas protects trade secrets, handling disputes in state and federal courts under laws like the Texas Uniform Trade Secrets Act and the Defend Trade Secrets Act, safeguarding your valuable information assets.</p>
+                </div>
+                <div class="pcard__footer">
+                    <hr class="pcard__hr"/>
+                    <span class="pcard__link">⏵ LEARN MORE</span>
+                </div>
+            </a>
+
+            <!-- Carte 9 -->
+            <a href="#" class="pcard">
+                <div class="pcard__body">
+                    <h3 class="pcard__title">Labor &amp; Employment Litigation</h3>
+                    <p class="pcard__text">Hicks Thomas defends employment lawsuits, counsels on workplace laws, and represents clients before agencies like the NLRB, EEOC, and OSHA, offering decades of experience in employment law litigation.</p>
+                </div>
+                <div class="pcard__footer">
+                    <hr class="pcard__hr"/>
+                    <span class="pcard__link">⏵ LEARN MORE</span>
+                </div>
+            </a>
+
+            <!-- Carte 10 -->
+            <a href="#" class="pcard">
+                <div class="pcard__body">
+                    <h3 class="pcard__title">Plaintiff's Litigation</h3>
+                    <p class="pcard__text">Hicks Thomas LLP leverages over 25 years of trial experience to represent plaintiffs in high-stakes disputes, offering flexible fee arrangements and delivering proven results in personal injury, business, and intellectual property cases.</p>
+                </div>
+                <div class="pcard__footer">
+                    <hr class="pcard__hr"/>
+                    <span class="pcard__link">⏵ LEARN MORE</span>
+                </div>
+            </a>
+
+            <!-- Carte 11 -->
+            <a href="#" class="pcard">
+                <div class="pcard__body">
+                    <h3 class="pcard__title">Real Estate Litigation</h3>
+                    <p class="pcard__text">Hicks Thomas excels in real estate litigation, offering pre-litigation evaluation and strategy to protect clients' rights through negotiation, litigation, or arbitration, leveraging deep expertise in commercial real estate disputes.</p>
+                </div>
+                <div class="pcard__footer">
+                    <hr class="pcard__hr"/>
+                    <span class="pcard__link">⏵ LEARN MORE</span>
+                </div>
+            </a>
+
+            <!-- Carte 12 — Carte sombre "Get Started" (appel à l'action) -->
+            <a href="contact.html" class="pcard pcard--dark">
+                <div class="pcard__body">
+                    <h3 class="pcard__title pcard__title--white">Get Started Here</h3>
+                    <p class="pcard__text pcard__text--white">Reach out to Hicks Thomas LLP for trusted legal support. Our experienced attorneys are here to safeguard your business and deliver solid results.</p>
+                </div>
+            </a>
+
+        </div>
+    </section>
+
+    <!-- ========================================
+         LOGOS BAR — Bande de logos/certifications
+         Les images sont dans le dossier images/
+    ======================================== -->
+    <section class="logos-bar">
+        <div class="logos-bar__container">
+            <img src="images/bestlawfirm-2026_300x273-2.png" alt="bestlawfirm" class="logos-bar__img" />
+            <img src="images/Cross-Border-Advisory-Solutions-Member-Firm.webp" alt="Cross Border Advisory Solutions" class="logos-bar__img" />
+        </div>
+    </section>
+
+    <!-- ========================================
+         FOOTER — Pied de page
+         Logo + liens rapides + coordonnées
+    ======================================== -->
+<footer class="footer">
+
+    <!-- LOGO -->
+    <div class="footer__logo-wrap">
+        <img src="images/LOGO.png" alt="Hicks Thomas LLP" class="footer__logo" />
+    </div>
+
+    <!-- OFFICES -->
+    <div class="footer__offices">
+
+        <div class="footer__office">
+            <h4>Houston</h4>
+            <address>700 Louisiana St.<br>Suite 2300<br>Houston, TX 77002</address>
+            <a href="tel:7135479100">713-547-9100</a>
+            <a href="https://maps.google.com/?q=700+Louisiana+St+Suite+2300+Houston+TX+77002" target="_blank" class="footer__map">
+                📍 Map & Directions
+            </a>
+        </div>
+
+        <div class="footer__office">
+            <h4>Austin</h4>
+            <address>111 Congress Ave.<br>Suite 1010<br>Austin, TX 78701</address>
+            <a href="tel:5128277990">512-827-7990</a>
+            <a href="https://maps.google.com/?q=111+Congress+Ave+Suite+1010+Austin+TX+78701" target="_blank" class="footer__map">
+                📍 Map & Directions
+            </a>
+        </div>
+
+        <div class="footer__office">
+            <h4>Amarillo</h4>
+            <address>619 S. Tyler St.<br>Suite 80B<br>Amarillo, TX 79101</address>
+            <a href="tel:8063109990">806-310-9990</a>
+            <a href="https://maps.google.com/?q=619+S+Tyler+St+Suite+80B+Amarillo+TX+79101" target="_blank" class="footer__map">
+                📍 Map & Directions
+            </a>
+        </div>
+
+        <div class="footer__office">
+            <h4>Beaumont</h4>
+            <address>2615 Calder Ave.<br>Suite 720<br>Beaumont, TX 77702</address>
+            <a href="tel:4092417252">409-241-7252</a>
+            <a href="https://maps.google.com/?q=2615+Calder+Ave+Suite+720+Beaumont+TX+77702" target="_blank" class="footer__map">
+                📍 Map & Directions
+            </a>
+        </div>
+
+        <div class="footer__office">
+            <h4>Sacramento</h4>
+            <address>701 University Ave.<br>Suite 106<br>Sacramento, CA 95825</address>
+            <a href="tel:9164474900">916-447-4900</a>
+            <a href="https://maps.google.com/?q=701+University+Ave+Suite+106+Sacramento+CA+95825" target="_blank" class="footer__map">
+                📍 Map & Directions
+            </a>
+        </div>
+
+    </div>
+
+    <!-- SOCIAL ICONS -->
+    <div class="footer__social">
+
+        <a href="https://instagram.com" target="_blank" aria-label="Instagram">
+            <img src="images/instagram.png" alt="Instagram" />
+        </a>
+        <a href="https://x.com" target="_blank" aria-label="X">
+            <img src="images/dribbble.png" alt="X" />
+        </a>
+        <a href="https://x.com" target="_blank" aria-label="twitter">
+            <img src="images/twitter.png" alt="twitter" />
+        </a>
+    </div>
+
+    <!-- DISCLAIMER -->
+    <div class="footer__disclaimer">
+        <p>UNLESS OTHERWISE NOTED, OUR LAWYERS ARE NOT CERTIFIED BY THE TEXAS BOARD OF LEGAL SPECIALIZATION. 
+        The publications contained in this site do not constitute legal advice. Legal advice can only be with 
+        knowledge of the clients specific facts. By putting these publications on our website, we do not intend 
+        to create a lawyer-client relationship with the user. Materials may not reflect the most current legal 
+        developments, verdicts or settlements. This information should in no way be taken as an indication for 
+        future results.</p>
+    </div>
+
+</footer>
+
+</body>
+</html>
