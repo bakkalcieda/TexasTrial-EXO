@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact — Cabinet Juridique</title>
+  <link rel="stylesheet" href="CSS/contact.css">
+</head>
+<body>
+  
+  <!-- ======== DRAWER CHECKBOX =========== -->
+  <input type="checkbox" id="drawerToggle" class="drawer__checkbox">
+  
+  <!-- ================== HEADER ============= -->
+  <header class="header">
+    <div class="header__inner">
+      <a href="index.html" class="header__logo">
+        <img src="images/logo.png" alt="Logo cabinet">
+      </a>
+      <label for="drawerToggle" class="header__burger">
+        <span></span>
+        <span></span>
+        <span></span>
+      </label>
+      <nav class="header__nav">
+        <ul class="nav__list">
+          <li class="nav__item"><a href="index.html" class="nav__link">Accueil</a></li>
+          <li class="nav__item"><a href="about.html" class="nav__link">À propos</a></li>
+          <li class="nav__item"><a href="attorneys.html" class="nav__link">Avocats</a></li>
+          <li class="nav__item"><a href="practice.html" class="nav__link">Pratiques</a></li>
+          <li class="nav__item nav__item--active"><a href="contact.html" class="nav__link">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  
+  <!-- =============  DRAWER MOBILE ============= -->
+  <div class="mobile-drawer">
+    <label for="drawerToggle" class="mobile-drawer__close">✕</label>
+    <ul class="mobile-drawer__list">
+      <li><a href="index.html" class="mobile-drawer__link">Accueil</a></li>
+      <li><a href="about.html" class="mobile-drawer__link">À propos</a></li>
+      <li><a href="attorneys.html" class="mobile-drawer__link">Avocats</a></li>
+      <li><a href="practice.html" class="mobile-drawer__link">Pratiques</a></li>
+      <li><a href="contact.html" class="mobile-drawer__link mobile-drawer__link--active">Contact</a></li>
+    </ul>
+  </div>
+  
+  <!-- ======= MAIN =========== -->
+  <main>
+    
+    <!-- ======= SECTION FORMULAIRE =========== -->
+    <section class="contact-form-section">
+      
+      <!-- TITRE AVEC COINS DÉCORATIFS -->
+      <div class="contact-title-wrap">
+        <div class="contact-title-box">
+          <h1 class="contact-title">Contact Cabinet Juridique</h1>
+          <p class="contact-subtitle">- Apprenez-en plus sur nos solutions juridiques innovantes -</p>
+        </div>
+      </div>
+      
+      <!-- FORMULAIRE -->
+      <form class="contact-form" action="#" method="POST">
+        
+        <div class="form-row">
+          <input type="text" name="prenom" placeholder="Prénom" required>
+          <input type="text" name="nom" placeholder="Nom" required>
+        </div>
+        
+        <div class="form-row">
+          <input type="email" name="email" placeholder="Courriel" required>
+          <input type="tel" name="telephone" placeholder="Téléphone">
+        </div>
+        
+        <div class="form-row form-row--full">
+          <select name="nouveau_client">
+            <option value="" disabled selected>Êtes-vous un nouveau client ?</option>
+            <option value="oui">Oui</option>
+            <option value="non">Non</option>
+          </select>
+        </div>
+        
+        <div class="form-row form-row--full">
+          <textarea name="message" placeholder="Message" rows="5"></textarea>
+        </div>
+        
+        <p class="form-privacy">
+          <strong>Votre vie privée compte :</strong> Nous vous encourageons à nous contacter via ce formulaire. 
+          Le fait de nous contacter ne crée pas de relation avocat-client. Nous respectons votre vie privée 
+          et protégeons vos informations. Veuillez éviter de partager des détails confidentiels avant 
+          qu'une relation formelle soit établie.
+        </p>
+        
+        <div class="form-submit-wrap">
+          <button type="submit" class="form-submit">Envoyer le formulaire</button>
+        </div>
+        
+      </form>
+      
+    </section>
+    
+    <!-- ======= SECTION BUREAUX =========== -->
+    <section class="offices-section">
+      <div class="offices-grid">
+        
+        <!-- BUREAU 1 -->
+        <div class="office-card">
+          <h2 class="office-card__name">Bureau Montréal</h2>
+          <div class="office-card__info">
+            <div class="office-card__address">
+              <p>123 Rue de la Justice</p>
+              <p>Suite 200</p>
+              <p>Montréal, QC H1A 1A1</p>
+            </div>
+            <div class="office-card__contacts">
+              <a href="tel:+15140000000" class="office-card__tel">
+                <span>📞</span> (514) 000-0000
+              </a>
+              <a href="tel:+15140000001" class="office-card__fax">
+                <span>🖨</span> (514) 000-0001
+              </a>
+              <a href="#" class="office-card__directions">
+                <span>📍</span> Directions
+              </a>
+            </div>
+          </div>
+          <div class="office-card__map">
+            <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2795.3!2d-73.5673!3d45.5017!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zNDXCsDMwJzA2LjEiTiA3M8KwMzQnMDIuMyJX!5e0!3m2!1sfr!2sca!4v1234567890"
+            width="100%" height="180" style="border:0;" allowfullscreen="" loading="lazy">
+          </iframe>
+        </div>
+      </div>
+      
+      <!-- BUREAU 2 -->
+      <div class="office-card">
+        <h2 class="office-card__name">Bureau Québec</h2>
+        <div class="office-card__info">
+          <div class="office-card__address">
+            <p>456 Avenue des Parlementaires</p>
+            <p>Suite 100</p>
+            <p>Québec, QC G1A 1A1</p>
+          </div>
+          <div class="office-card__contacts">
+            <a href="tel:+14180000000" class="office-card__tel">
+              <span>📞</span> (418) 000-0000
+            </a>
+            <a href="tel:+14180000001" class="office-card__fax">
+              <span>🖨</span> (418) 000-0001
+            </a>
+            <a href="#" class="office-card__directions">
+              <span>📍</span> Directions
+            </a>
+          </div>
+        </div>
+        <div class="office-card__map">
+          <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2795.3!2d-71.2080!3d46.8139!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zNDXCsDMwJzA2LjEiTiA3M8KwMzQnMDIuMyJX!5e0!3m2!1sfr!2sca!4v1234567890"
+          width="100%" height="180" style="border:0;" allowfullscreen="" loading="lazy">
+        </iframe>
+      </div>
+    </div>
+    
+    <!-- BUREAU 3 -->
+    <div class="office-card">
+      <h2 class="office-card__name">Bureau Laval</h2>
+      <div class="office-card__info">
+        <div class="office-card__address">
+          <p>789 Boulevard des Laurentides</p>
+          <p>Suite 300</p>
+          <p>Laval, QC H7A 1A1</p>
+        </div>
+        <div class="office-card__contacts">
+          <a href="tel:+14500000000" class="office-card__tel">
+            <span>📞</span> (450) 000-0000
+          </a>
+          <a href="tel:+14500000001" class="office-card__fax">
+            <span>🖨</span> (450) 000-0001
+          </a>
+          <a href="#" class="office-card__directions">
+            <span>📍</span> Directions
+          </a>
+        </div>
+      </div>
+      <div class="office-card__map">
+        <iframe
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2795.3!2d-73.7124!3d45.6066!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zNDXCsDMwJzA2LjEiTiA3M8KwMzQnMDIuMyJX!5e0!3m2!1sfr!2sca!4v1234567890"
+        width="100%" height="180" style="border:0;" allowfullscreen="" loading="lazy">
+      </iframe>
+    </div>
+  </div>
+  
+  <!-- BUREAU 4 -->
+  <div class="office-card">
+    <h2 class="office-card__name">Bureau Longueuil</h2>
+    <div class="office-card__info">
+      <div class="office-card__address">
+        <p>321 Rue Saint-Charles</p>
+        <p>Suite 400</p>
+        <p>Longueuil, QC J4H 1A1</p>
+      </div>
+      <div class="office-card__contacts">
+        <a href="tel:+14500000002" class="office-card__tel">
+          <span>📞</span> (450) 000-0002
+        </a>
+        <a href="tel:+14500000003" class="office-card__fax">
+          <span>🖨</span> (450) 000-0003
+        </a>
+        <a href="#" class="office-card__directions">
+          <span>📍</span> Directions
+        </a>
+      </div>
+    </div>
+    <div class="office-card__map">
+      <iframe
+      src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2795.3!2d-73.5118!3d45.5312!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zNDXCsDMwJzA2LjEiTiA3M8KwMzQnMDIuMyJX!5e0!3m2!1sfr!2sca!4v1234567890"
+      width="100%" height="180" style="border:0;" allowfullscreen="" loading="lazy">
+    </iframe>
+  </div>
+</div>
+
+<!-- BUREAU 5 -->
+<div class="office-card">
+  <h2 class="office-card__name">Bureau Sherbrooke</h2>
+  <div class="office-card__info">
+    <div class="office-card__address">
+      <p>654 Rue King Ouest</p>
+      <p>Suite 500</p>
+      <p>Sherbrooke, QC J1H 1A1</p>
+    </div>
+    <div class="office-card__contacts">
+      <a href="tel:+18190000000" class="office-card__tel">
+        <span>📞</span> (819) 000-0000
+      </a>
+      <a href="tel:+18190000001" class="office-card__fax">
+        <span>🖨</span> (819) 000-0001
+      </a>
+      <a href="#" class="office-card__directions">
+        <span>📍</span> Directions
+      </a>
+    </div>
+  </div>
+  <div class="office-card__map">
+    <iframe
+    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2795.3!2d-71.8929!3d45.4042!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zNDXCsDMwJzA2LjEiTiA3M8KwMzQnMDIuMyJX!5e0!3m2!1sfr!2sca!4v1234567890"
+    width="100%" height="180" style="border:0;" allowfullscreen="" loading="lazy">
+  </iframe>
+</div>
+</div>
+
+</div>
+</section>
+
+</main>
+
+<!-- ============  FOOTER ====================== -->
+<footer class="footer">
+
+    <!-- LOGO CENTRÉ -->
+    <div class="footer__logo-wrap">
+        <a href="index.html">
+            <img src="images/logo.png" alt="Logo cabinet">
+        </a>
+    </div>
+
+    <!-- COLONNES BUREAUX -->
+    <div class="footer__mid">
+        <div class="footer__mid-inner">  <!-- ← Wrapper manquant ! -->
+
+            <div class="footer-office">
+                <h3>Montréal</h3>
+                <p>123 Rue de la Justice</p>
+                <p>Suite 200</p>
+                <p>Montréal, QC H1A 1A1</p>
+                <p>(514) 000-0000</p>
+                <a href="#">📍 Plan & Directions</a>
+            </div>
+
+            <div class="footer-office">
+                <h3>Québec</h3>
+                <p>456 Ave des Parlementaires</p>
+                <p>Suite 100</p>
+                <p>Québec, QC G1A 1A1</p>
+                <p>(418) 000-0000</p>
+                <a href="#">📍 Plan & Directions</a>
+            </div>
+
+            <div class="footer-office">
+                <h3>Laval</h3>
+                <p>789 Boul. des Laurentides</p>
+                <p>Suite 300</p>
+                <p>Laval, QC H7A 1A1</p>
+                <p>(450) 000-0000</p>
+                <a href="#">📍 Plan & Directions</a>
+            </div>
+
+            <div class="footer-office">
+                <h3>Longueuil</h3>
+                <p>321 Rue Saint-Charles</p>
+                <p>Suite 400</p>
+                <p>Longueuil, QC J4H 1A1</p>
+                <p>(450) 000-0002</p>
+                <a href="#">📍 Plan & Directions</a>
+            </div>
+
+            <div class="footer-office">
+                <h3>Sherbrooke</h3>
+                <p>654 Rue King Ouest</p>
+                <p>Suite 500</p>
+                <p>Sherbrooke, QC J1H 1A1</p>
+                <p>(819) 000-0000</p>
+                <a href="#">📍 Plan & Directions</a>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- RÉSEAUX SOCIAUX -->
+    <div class="footer__social">
+        <a href="#" aria-label="Instagram">&#9419;</a>
+        <a href="#" aria-label="Dribbble">&#9420;</a>
+        <a href="#" aria-label="Twitter">&#9429;</a>
+    </div>
+
+</footer>

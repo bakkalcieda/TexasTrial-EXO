@@ -675,6 +675,7 @@ pour que ~ fonctionne sur drawer et overlay
         width: 300px;
         height: 300px;
         flex-shrink: 0;
+        
     }
     
     .practice-cards__grid { grid-template-columns: repeat(2, 1fr); }
